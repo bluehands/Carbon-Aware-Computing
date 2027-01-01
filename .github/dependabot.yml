@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directories:
+      - "/src/CarbonAwareComputing.ExecutionForecast.Function"
+      - "/src/CarbonAwareComputing.ForecastUpdater.Function"
+      - "/src/CarbonAwareComputing.ForecastUpdater"
+      - "/src/CarbonAwareComputing.Functions"
+      - "/src/CarbonAwareComputing.GridCarbonIntensity.Function"
+      - "/src/CarbonAwareComputing"
+      - "/src/CarbonAwareComputing/CarbonAware.DataSources.WattTime"
+      - "/tests/CarbonAwareComputing.ExecutionForecast.Test"
+      - "/tests/CarbonAwareComputing.ForecastUpdater.Test"
+      - "/tools/CarbonAwareComputing.ForecastDownloader"
+    schedule:
+      interval: "weekly"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
